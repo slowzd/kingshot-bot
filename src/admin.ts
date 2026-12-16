@@ -22,6 +22,15 @@ import { randomUUID } from "node:crypto";
 import { homedir } from "node:os";
 import path from "node:path";
 import {
+  BRACKET_SIZE,
+  MAX_PLAYER_COUNT,
+  fetchKingdomRanking,
+  fetchPlayerRanking,
+  fetchTopAllianceKingdomRanking,
+  formatKingdomRanking,
+  formatPlayerRanking,
+} from "./bracket.ts";
+import {
   parseRequestPlan,
   requestPlanSchema,
   requestPlannerSystemMessage,
@@ -52,6 +61,36 @@ const clientId = snowflake("DISCORD_CLIENT_ID");
 const guildId = snowflake("DISCORD_GUILD_ID");
 
 const commands = [
+  new SlashCommandBuilder()
+    .setName("kingdoms")
+    .setDescription("Rank kingdoms 2328–2428 by total power")
+    .addSubcommand((subcommand) => subcommand.setName("top5").setDescription("Show the top five kingdoms"))
+    .addSubcommand((subcommand) =>
+      subcommand
+        .setName("top")
+        .setDescription("Show the strongest kingdoms")
+        .addIntegerOption((option) =>
+          option.setName("count").setDescription("Number of kingdoms to show")
+            .setMinValue(1).setMaxValue(BRACKET_SIZE).setRequired(true),
+        ),
+    )
+    .addSubcommand((subcommand) => subcommand.setName("all").setDescription("Show the full bracket ranking")),
+  new SlashCommandBuilder()
+    .setName("players")
+    .setDescription("Rank players in kingdoms 2328–2428")
+    .addSubcommand((subcommand) => subcommand.setName("top20").setDescription("Show the top 20 players by power"))
+    .addSubcommand((subcommand) =>
+      subcommand
+        .setName("top")
+        .setDescription("Show the strongest players")
+        .addIntegerOption((option) =>
+          option.setName("count").setDescription("Number of players to show")
+            .setMinValue(1).setMaxValue(MAX_PLAYER_COUNT).setRequired(true),
+        ),
+    ),
+  new SlashCommandBuilder()
+    .setName("total5")
+    .setDescription("Rank kingdoms by the combined power of their top five alliances"),
   new SlashCommandBuilder()
     .setName("role")
     .setDescription("Manage member roles")
@@ -682,6 +721,37 @@ async function handleCommand(interaction: ChatInputCommandInteraction): Promise<
   const guild = interaction.guild;
   if (!guild || guild.id !== guildId) {
     await interaction.reply({ content: "This bot is configured for a different server.", ephemeral: true });
+    return;
+  }
+
+  if (interaction.commandName === "kingdoms" || interaction.commandName === "players"
+    || interaction.commandName === "total5") {
+    await interaction.deferReply();
+    try {
+      let messages: string[];
+      if (interaction.commandName === "kingdoms") {
+        const subcommand = interaction.options.getSubcommand();
+        messages = formatKingdomRanking(await fetchKingdomRanking(), subcommand === "top5" ? 5
+          : subcommand === "top" ? interaction.options.getInteger("count", true) : BRACKET_SIZE);
+      } else if (interaction.commandName === "total5") {
+        messages = formatKingdomRanking(await fetchTopAllianceKingdomRanking(), 5, "top5-alliances");
+      } else {
+        const subcommand = interaction.options.getSubcommand();
+        const count = subcommand === "top" ? interaction.options.getInteger("count", true) : 20;
+        messages = formatPlayerRanking(await fetchPlayerRanking(count));
+      }
+      await interaction.editReply({ content: messages[0], allowedMentions: { parse: [] } });
+      for (const content of messages.slice(1)) {
+        await interaction.followUp({ content, allowedMentions: { parse: [] } });
+      }
+    } catch (error) {
+      console.error(`Command /${interaction.commandName} failed:`, error);
+      const reason = error instanceof Error ? error.message : String(error);
+      await interaction.editReply({
+        content: `Could not produce a complete bracket ranking: ${reason.slice(0, 500)}`,
+        allowedMentions: { parse: [] },
+      });
+    }
     return;
   }
 

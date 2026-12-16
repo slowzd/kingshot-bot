@@ -105,6 +105,12 @@ Normal posts still use `DISCORD_CHANNEL_ID` (production channel `155928852520186
 
 The always-on command bot adds these guild-specific slash commands:
 
+- `/kingdoms all` – list all 101 kingdoms from **2328–2428**, ordered by Mightpulse's total kingdom power.
+- `/kingdoms top5` – list the five strongest kingdoms in that bracket.
+- `/kingdoms top count:14` – list the strongest kingdoms, choosing any count from 1 to 101.
+- `/total5` – list the five strongest kingdoms by the combined power of their top five alliances.
+- `/players top20` – list the 20 strongest individual players across the bracket, using the in-game Personal Power board.
+- `/players top count:14` – list the strongest players, choosing any count from 1 to 101.
 - `/role assign member role`
 - `/role remove member role`
 - `/channel rename channel name`
@@ -112,7 +118,11 @@ The always-on command bot adds these guild-specific slash commands:
 - `/channel create name type category` (`category` is optional; types are text, voice, or category)
 - `/request description` – describe a server task in plain language. The bot privately previews channel create/rename/move, role assign/remove, and message-post actions; only the requester can approve the plan, and it expires after five minutes.
 
-Set `DISCORD_CLIENT_ID` to the application ID and `DISCORD_GUILD_ID` to the server ID in the environment where `npm run bot` runs. Invite the existing bot application to the server with the `bot` and `applications.commands` scopes and grant **Manage Roles** and **Manage Channels**. Put the bot's highest role above roles it should assign or remove. The commands require the invoking member to have the matching management permission; non-administrators can only manage roles below their highest role.
+The ranking commands are available to server members and publish their results in the channel; the full kingdom list may span multiple messages. Each request fetches current available Mightpulse data for every kingdom, which can take time and may reflect different capture times. `/kingdoms` uses the total reported by the kingdom endpoint; `/total5` instead sums ranks 1–5 on the in-game Alliance Power board (`1`), and player rankings use board `3` scores. If a player appears in more than one kingdom's snapshot, only their highest-power entry is shown. If any kingdom cannot be loaded or lacks the required ranking data, the command reports the failure instead of publishing an incomplete ranking. The bot needs permission to send messages in the channel.
+
+Mightpulse provides at most 100 ranked players per kingdom. For a top-101 request, the bot checks whether those snapshots are sufficient to determine the result; if not, it reports an error instead of presenting an uncertain ranking. Larger player lists may span multiple Discord messages.
+
+Set `DISCORD_CLIENT_ID` to the application ID and `DISCORD_GUILD_ID` to the server ID in the environment where `npm run bot` runs. Invite the existing bot application to the server with the `bot` and `applications.commands` scopes and grant **Manage Roles** and **Manage Channels**. Put the bot's highest role above roles it should assign or remove. The role and channel commands require the invoking member to have the matching management permission; non-administrators can only manage roles below their highest role.
 
 `/request` is restricted to server administrators. It uses the GitHub Copilot SDK, so the bot host must have Copilot authentication configured and access to a Copilot subscription. The request text and channel/role names and IDs are sent to Copilot to produce a plan; the model has no Discord or local-system tools. Plans cannot delete channels, change permissions, or perform actions outside the listed allowlist. Role changes require an explicit member mention, and message posts suppress all mentions. The bot rechecks permissions and targets before approval and execution; a failed multi-action request stops and reports any earlier completed actions.
 

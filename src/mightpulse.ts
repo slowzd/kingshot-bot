@@ -22,7 +22,14 @@ function isPositiveInteger(value: unknown): value is number {
   return typeof value === "number" && Number.isSafeInteger(value) && value > 0;
 }
 
-export function parsePowerSnapshot(data: unknown, kingdom: number): PowerSnapshot {
+export function parsePowerSnapshot(
+  data: unknown,
+  kingdom: number,
+  limit = TRACKED_ALLIANCE_LIMIT,
+): PowerSnapshot {
+  if (!Number.isSafeInteger(limit) || limit < 1 || limit > TRACKED_ALLIANCE_LIMIT) {
+    throw new Error(`Alliance limit must be between 1 and ${TRACKED_ALLIANCE_LIMIT}.`);
+  }
   if (
     !isRecord(data) ||
     ("ok" in data && data.ok !== true) ||
@@ -55,7 +62,7 @@ export function parsePowerSnapshot(data: unknown, kingdom: number): PowerSnapsho
       throw new Error("Mightpulse returned duplicate alliances or ranks.");
     }
     ranks.add(row.rank);
-    if (row.rank > TRACKED_ALLIANCE_LIMIT) continue;
+    if (row.rank > limit) continue;
     if (
       !isPositiveInteger(row.aid) ||
       row.kid !== kingdom ||
