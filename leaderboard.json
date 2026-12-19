@@ -2,142 +2,142 @@
   "version": 2,
   "kingdom": 2426,
   "weekStart": "2026-12-14T01:00:00.000Z",
-  "updates": 5,
-  "lastHour": "2026-12-18T01",
+  "updates": 6,
+  "lastHour": "2026-12-19T01",
   "finalPosted": false,
   "alliances": [
     {
       "id": 243500085,
       "tag": "WTR",
       "name": "Winterfell",
-      "totalPower": 42206888061,
-      "observations": 5
+      "totalPower": 50653156175,
+      "observations": 6
     },
     {
       "id": 243500078,
       "tag": "WIN",
       "name": "Winners",
-      "totalPower": 38529746568,
-      "observations": 5
+      "totalPower": 46480350956,
+      "observations": 6
     },
     {
       "id": 243500008,
       "tag": "RxR",
       "name": "FAFO",
-      "totalPower": 34441512048,
-      "observations": 5
+      "totalPower": 40993330605,
+      "observations": 6
     },
     {
       "id": 243500353,
       "tag": "BET",
       "name": "Besties",
-      "totalPower": 25724059819,
-      "observations": 5
+      "totalPower": 31083307247,
+      "observations": 6
     },
     {
       "id": 243500045,
       "tag": "SAO",
       "name": "FAFO2",
-      "totalPower": 23510531789,
-      "observations": 5
+      "totalPower": 28198373474,
+      "observations": 6
     },
     {
       "id": 243500113,
       "tag": "ZYN",
       "name": "Summerfell",
-      "totalPower": 20581520131,
-      "observations": 5
+      "totalPower": 24730927745,
+      "observations": 6
     },
     {
       "id": 243500119,
       "tag": "win",
       "name": "WINAcademy",
-      "totalPower": 18788957871,
-      "observations": 5
+      "totalPower": 22324874703,
+      "observations": 6
     },
     {
       "id": 243500746,
       "tag": "LFG",
       "name": "BestAlliance",
-      "totalPower": 14896332980,
-      "observations": 5
+      "totalPower": 17957043150,
+      "observations": 6
     },
     {
       "id": 243500023,
       "tag": "RBL",
       "name": "REBELS",
-      "totalPower": 12360990792,
-      "observations": 5
+      "totalPower": 14885438582,
+      "observations": 6
     },
     {
       "id": 243500004,
       "tag": "CLM",
       "name": "CalmDown",
-      "totalPower": 14786250913,
-      "observations": 5
+      "totalPower": 18238175540,
+      "observations": 6
     },
     {
       "id": 243500915,
       "tag": "wtr",
       "name": "FIGHTER",
-      "totalPower": 5741722022,
-      "observations": 5
+      "totalPower": 6673431236,
+      "observations": 6
     },
     {
       "id": 243500248,
       "tag": "bet",
       "name": "BestAcademy",
-      "totalPower": 5378350061,
-      "observations": 5
+      "totalPower": 6529898770,
+      "observations": 6
     },
     {
       "id": 243500437,
       "tag": "MVL",
       "name": "Marvel",
-      "totalPower": 3072197548,
-      "observations": 5
+      "totalPower": 3688687355,
+      "observations": 6
     },
     {
       "id": 243500643,
       "tag": "VHh",
       "name": "AlwaysACTIVE",
-      "totalPower": 3039102819,
-      "observations": 5
+      "totalPower": 3641729820,
+      "observations": 6
     },
     {
       "id": 243500525,
       "tag": "rxr",
       "name": "RxR×Academy",
-      "totalPower": 2559588188,
-      "observations": 5
+      "totalPower": 3033191603,
+      "observations": 6
     },
     {
       "id": 243500349,
       "tag": "DXA",
       "name": "Dutchwar",
-      "totalPower": 2259134536,
-      "observations": 5
+      "totalPower": 2715836455,
+      "observations": 6
     },
     {
       "id": 243500774,
       "tag": "Mgc",
       "name": "MagnificAliados",
-      "totalPower": 1826539711,
-      "observations": 5
+      "totalPower": 2212247210,
+      "observations": 6
     },
     {
       "id": 243500086,
       "tag": "WRS",
       "name": "WarriorsS",
-      "totalPower": 1615744408,
-      "observations": 5
+      "totalPower": 1896649820,
+      "observations": 6
     },
     {
       "id": 243500402,
       "tag": "aHD",
       "name": "MaKaMa",
-      "totalPower": 1412777962,
-      "observations": 5
+      "totalPower": 1698979098,
+      "observations": 6
     },
     {
       "id": 243500518,
@@ -145,8 +145,15 @@
       "name": "ESPAÑA",
       "totalPower": 1364527250,
       "observations": 5
+    },
+    {
+      "id": 243500325,
+      "tag": "KvK",
+      "name": "FAFO",
+      "totalPower": 335083988,
+      "observations": 1
     }
   ],
-  "lastPostedAt": "2026-12-18T02:01:23.658Z",
-  "lastApiCapturedAt": "2026-12-18T00:20:41.918Z"
+  "lastPostedAt": "2026-12-19T02:01:35.981Z",
+  "lastApiCapturedAt": "2026-12-19T00:22:12.693Z"
 }
