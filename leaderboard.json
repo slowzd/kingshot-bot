@@ -2,135 +2,135 @@
   "version": 2,
   "kingdom": 2426,
   "weekStart": "2026-12-21T01:00:00.000Z",
-  "updates": 4,
-  "lastHour": "2026-12-24T01",
+  "updates": 5,
+  "lastHour": "2026-12-25T01",
   "finalPosted": false,
   "alliances": [
     {
       "id": 243500085,
       "tag": "WTR",
       "name": "Winterfell",
-      "totalPower": 34411353601,
-      "observations": 4
+      "totalPower": 43224349687,
+      "observations": 5
     },
     {
       "id": 243500078,
       "tag": "WIN",
       "name": "Winners",
-      "totalPower": 33285523407,
-      "observations": 4
+      "totalPower": 41720014093,
+      "observations": 5
     },
     {
       "id": 243500008,
       "tag": "RxR",
       "name": "FAFO",
-      "totalPower": 28221567535,
-      "observations": 4
+      "totalPower": 35512050491,
+      "observations": 5
     },
     {
       "id": 243500353,
       "tag": "BET",
       "name": "Besties",
-      "totalPower": 22394349688,
-      "observations": 4
+      "totalPower": 28103651102,
+      "observations": 5
     },
     {
       "id": 243500045,
       "tag": "SAO",
       "name": "FAFO2",
-      "totalPower": 19945421267,
-      "observations": 4
+      "totalPower": 25060248475,
+      "observations": 5
     },
     {
       "id": 243500113,
       "tag": "ZYN",
       "name": "Summerfell",
-      "totalPower": 17149032664,
-      "observations": 4
+      "totalPower": 21511678979,
+      "observations": 5
     },
     {
       "id": 243500119,
       "tag": "win",
       "name": "WINAcademy",
-      "totalPower": 15251492400,
-      "observations": 4
+      "totalPower": 19140150682,
+      "observations": 5
     },
     {
       "id": 243500746,
       "tag": "LFG",
       "name": "BestAlliance",
-      "totalPower": 12004454000,
-      "observations": 4
+      "totalPower": 14991328156,
+      "observations": 5
     },
     {
       "id": 243500004,
       "tag": "CLM",
       "name": "CalmDown",
-      "totalPower": 10935986427,
-      "observations": 4
+      "totalPower": 13748618505,
+      "observations": 5
     },
     {
       "id": 243500023,
       "tag": "RBL",
       "name": "REBELS",
-      "totalPower": 10599608591,
-      "observations": 4
+      "totalPower": 13296486535,
+      "observations": 5
     },
     {
       "id": 243500248,
       "tag": "bet",
       "name": "BestAcademy",
-      "totalPower": 4797406599,
-      "observations": 4
+      "totalPower": 6016910531,
+      "observations": 5
     },
     {
       "id": 243500915,
       "tag": "wtr",
       "name": "FIGHTER",
-      "totalPower": 3806988714,
-      "observations": 4
+      "totalPower": 4789878340,
+      "observations": 5
     },
     {
       "id": 243500643,
       "tag": "VHh",
       "name": "AlwaysACTIVE",
-      "totalPower": 2509832822,
-      "observations": 4
+      "totalPower": 3139777347,
+      "observations": 5
     },
     {
       "id": 243500437,
       "tag": "MVL",
       "name": "Marvel",
-      "totalPower": 2391514361,
-      "observations": 4
+      "totalPower": 2995483243,
+      "observations": 5
     },
     {
       "id": 243500525,
       "tag": "rxr",
       "name": "RxR×Academy",
-      "totalPower": 1992749824,
-      "observations": 4
+      "totalPower": 2478784256,
+      "observations": 5
     },
     {
       "id": 243500349,
       "tag": "DXA",
       "name": "Dutchwar",
-      "totalPower": 1838943769,
-      "observations": 4
+      "totalPower": 2301393434,
+      "observations": 5
     },
     {
       "id": 243500774,
       "tag": "Mgc",
       "name": "MagnificAliados",
-      "totalPower": 1645119184,
-      "observations": 4
+      "totalPower": 2066212382,
+      "observations": 5
     },
     {
       "id": 243500402,
       "tag": "aHD",
       "name": "MaKaMa",
-      "totalPower": 1156044268,
-      "observations": 4
+      "totalPower": 1419219968,
+      "observations": 5
     },
     {
       "id": 243500086,
@@ -143,10 +143,17 @@
       "id": 243500518,
       "tag": "NAT",
       "name": "ESPAÑA",
-      "totalPower": 1090695980,
-      "observations": 4
+      "totalPower": 1363369975,
+      "observations": 5
+    },
+    {
+      "id": 243500231,
+      "tag": "THs",
+      "name": "RägNärøK",
+      "totalPower": 262946429,
+      "observations": 1
     }
   ],
-  "lastPostedAt": "2026-12-24T02:01:27.284Z",
-  "lastApiCapturedAt": "2026-12-24T00:21:03.635Z"
+  "lastPostedAt": "2026-12-25T02:01:24.627Z",
+  "lastApiCapturedAt": "2026-12-25T00:18:21.237Z"
 }
