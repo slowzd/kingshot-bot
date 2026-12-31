@@ -2,154 +2,302 @@
 export const snapshotLog = {
   "kingdom": 2426,
   "latest": {
-    "update": "2026-12-30T01:01:00.000Z",
-    "fetchedAt": "2026-12-30T02:01:28.308Z",
-    "apiCapturedAt": "2026-12-30T00:16:34.532Z",
-    "apiAgeMinutes": 105,
+    "update": "2026-12-31T01:01:00.000Z",
+    "fetchedAt": "2026-12-31T02:01:31.919Z",
+    "apiCapturedAt": "2026-12-31T00:17:55.072Z",
+    "apiAgeMinutes": 104,
     "alliances": [
       {
         "rank": 1,
         "id": 243500085,
         "tag": "WTR",
         "name": "Winterfell",
-        "power": 9184358220
+        "power": 9282529353
       },
       {
         "rank": 2,
         "id": 243500078,
         "tag": "WIN",
         "name": "Winners",
-        "power": 9179824316
+        "power": 9277986235
       },
       {
         "rank": 3,
         "id": 243500008,
         "tag": "RxR",
         "name": "FAFO",
-        "power": 7659986275
+        "power": 7734019414
       },
       {
         "rank": 4,
         "id": 243500353,
         "tag": "BET",
         "name": "Besties",
-        "power": 5666366284
+        "power": 5724483894
       },
       {
         "rank": 5,
         "id": 243500045,
         "tag": "SAO",
         "name": "FAFO2",
-        "power": 5398875150
+        "power": 5487954070
       },
       {
         "rank": 6,
         "id": 243500113,
         "tag": "ZYN",
         "name": "Summerfell",
-        "power": 4559877809
+        "power": 4599311500
       },
       {
         "rank": 7,
         "id": 243500119,
         "tag": "win",
         "name": "WINAcademy",
-        "power": 3989820978
+        "power": 4039396030
       },
       {
         "rank": 8,
         "id": 243500746,
         "tag": "LFG",
         "name": "BestAlliance",
-        "power": 3118401206
+        "power": 3142145783
       },
       {
         "rank": 9,
         "id": 243500004,
         "tag": "CLM",
         "name": "CalmDown",
-        "power": 2905717790
+        "power": 2885972027
       },
       {
         "rank": 10,
         "id": 243500023,
         "tag": "RBL",
         "name": "REBELS",
-        "power": 2844518891
+        "power": 2874223495
       },
       {
         "rank": 11,
         "id": 243500248,
         "tag": "bet",
         "name": "BestAcademy",
-        "power": 1279372483
+        "power": 1305165467
       },
       {
         "rank": 12,
         "id": 243500915,
         "tag": "wtr",
         "name": "SeattleInc",
-        "power": 1033690134
+        "power": 1051828869
       },
       {
         "rank": 13,
         "id": 243500643,
         "tag": "VHh",
         "name": "AlwaysACTIVE",
-        "power": 658467101
+        "power": 665698107
       },
       {
         "rank": 14,
         "id": 243500437,
         "tag": "MVL",
         "name": "Marvel",
-        "power": 580230663
+        "power": 605261266
       },
       {
         "rank": 15,
         "id": 243500525,
         "tag": "rxr",
         "name": "RxR×Academy",
-        "power": 501348894
+        "power": 502968376
       },
       {
         "rank": 16,
         "id": 243500349,
         "tag": "DXA",
         "name": "Dutchwar",
-        "power": 470132781
+        "power": 471026283
       },
       {
         "rank": 17,
         "id": 243500774,
         "tag": "Mgc",
         "name": "MagnificAliados",
-        "power": 445080706
+        "power": 450050044
       },
       {
         "rank": 18,
+        "id": 243500402,
+        "tag": "aHD",
+        "name": "MaKaMa",
+        "power": 272856569
+      },
+      {
+        "rank": 19,
         "id": 243500518,
         "tag": "NAT",
         "name": "ESPAÑA",
         "power": 272673995
       },
       {
-        "rank": 19,
-        "id": 243500402,
-        "tag": "aHD",
-        "name": "MaKaMa",
-        "power": 268029539
-      },
-      {
         "rank": 20,
         "id": 243500231,
         "tag": "THs",
         "name": "RägNärøK",
-        "power": 266605691
+        "power": 267119700
       }
     ]
   },
   "history": [
+    {
+      "update": "2026-12-31T01:01:00.000Z",
+      "fetchedAt": "2026-12-31T02:01:31.919Z",
+      "apiCapturedAt": "2026-12-31T00:17:55.072Z",
+      "apiAgeMinutes": 104,
+      "alliances": [
+        {
+          "rank": 1,
+          "id": 243500085,
+          "tag": "WTR",
+          "name": "Winterfell",
+          "power": 9282529353
+        },
+        {
+          "rank": 2,
+          "id": 243500078,
+          "tag": "WIN",
+          "name": "Winners",
+          "power": 9277986235
+        },
+        {
+          "rank": 3,
+          "id": 243500008,
+          "tag": "RxR",
+          "name": "FAFO",
+          "power": 7734019414
+        },
+        {
+          "rank": 4,
+          "id": 243500353,
+          "tag": "BET",
+          "name": "Besties",
+          "power": 5724483894
+        },
+        {
+          "rank": 5,
+          "id": 243500045,
+          "tag": "SAO",
+          "name": "FAFO2",
+          "power": 5487954070
+        },
+        {
+          "rank": 6,
+          "id": 243500113,
+          "tag": "ZYN",
+          "name": "Summerfell",
+          "power": 4599311500
+        },
+        {
+          "rank": 7,
+          "id": 243500119,
+          "tag": "win",
+          "name": "WINAcademy",
+          "power": 4039396030
+        },
+        {
+          "rank": 8,
+          "id": 243500746,
+          "tag": "LFG",
+          "name": "BestAlliance",
+          "power": 3142145783
+        },
+        {
+          "rank": 9,
+          "id": 243500004,
+          "tag": "CLM",
+          "name": "CalmDown",
+          "power": 2885972027
+        },
+        {
+          "rank": 10,
+          "id": 243500023,
+          "tag": "RBL",
+          "name": "REBELS",
+          "power": 2874223495
+        },
+        {
+          "rank": 11,
+          "id": 243500248,
+          "tag": "bet",
+          "name": "BestAcademy",
+          "power": 1305165467
+        },
+        {
+          "rank": 12,
+          "id": 243500915,
+          "tag": "wtr",
+          "name": "SeattleInc",
+          "power": 1051828869
+        },
+        {
+          "rank": 13,
+          "id": 243500643,
+          "tag": "VHh",
+          "name": "AlwaysACTIVE",
+          "power": 665698107
+        },
+        {
+          "rank": 14,
+          "id": 243500437,
+          "tag": "MVL",
+          "name": "Marvel",
+          "power": 605261266
+        },
+        {
+          "rank": 15,
+          "id": 243500525,
+          "tag": "rxr",
+          "name": "RxR×Academy",
+          "power": 502968376
+        },
+        {
+          "rank": 16,
+          "id": 243500349,
+          "tag": "DXA",
+          "name": "Dutchwar",
+          "power": 471026283
+        },
+        {
+          "rank": 17,
+          "id": 243500774,
+          "tag": "Mgc",
+          "name": "MagnificAliados",
+          "power": 450050044
+        },
+        {
+          "rank": 18,
+          "id": 243500402,
+          "tag": "aHD",
+          "name": "MaKaMa",
+          "power": 272856569
+        },
+        {
+          "rank": 19,
+          "id": 243500518,
+          "tag": "NAT",
+          "name": "ESPAÑA",
+          "power": 272673995
+        },
+        {
+          "rank": 20,
+          "id": 243500231,
+          "tag": "THs",
+          "name": "RägNärøK",
+          "power": 267119700
+        }
+      ]
+    },
     {
       "update": "2026-12-30T01:01:00.000Z",
       "fetchedAt": "2026-12-30T02:01:28.308Z",
